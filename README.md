@@ -19,22 +19,18 @@
 
 ### 💬 About Me
 
-<table>
-  <tr>
-    <td valign="middle" width="70%">
-      <ul>
-        <li>📱 Fokus pada pengembangan aplikasi <b>Mobile</b> (Android/Cross-platform) dan <b>Web</b>.</li>
-        <li>⚙️ Terbiasa membangun <i>backend</i> dengan <b>Laravel, Java & Python</b>, serta <i>environment</i> berbasis <b>Docker, XAMPP & Laragon</b>.</li>
-        <li>🚀 Terbuka untuk kolaborasi dan pengerjaan project baru.</li>
-        <li>🤝 Yuk terhubung di <a href="https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/">LinkedIn</a>, baca tulisan di <a href="https://medium.com/@noahkirim">Medium</a>, atau cek desain di <a href="https://dribbble.com/rifat_centrino">Dribbble</a>!</li>
-      </ul>
-    </td>
-    <td align="center" valign="middle" width="30%">
-      <img width="200" src="./furina.png" alt="Furina" /><br/>
-      <sub>Art by <b>pport</b></sub>
-    </td>
-  </tr>
-</table>
+<img align="right" width="180" src="./furina.png" alt="Furina (Art by pport)" title="Art by pport" />
+
+Halo! Saya **Muhammad Rif'at Al Fatona** (ZyRito-dit), seorang developer yang berfokus pada pengembangan aplikasi **Mobile** (Android & Cross-platform) dan **Web**.
+
+- 📱 Membangun aplikasi mobile menggunakan **Kotlin, Flutter & React Native**.
+- ⚙️ Mengembangkan *backend* dengan **Laravel, Java & Python**, serta mengelola *environment* via **Docker, XAMPP & Laragon**.
+- 🚀 Terbuka untuk kolaborasi dan pengerjaan project baru.
+- 🤝 Mari terhubung di [LinkedIn](https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/), baca tulisan di [Medium](https://medium.com/@noahkirim), atau cek desain di [Dribbble](https://dribbble.com/rifat_centrino)!
+
+<sub>🎨 <i>Illustration by <b>pport</b></i></sub>
+
+<br clear="right"/>
 
 ---
 
