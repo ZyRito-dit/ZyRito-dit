@@ -3,14 +3,15 @@
 # Hi there, I'm ZyRito-dit 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F85D7F&center=true&vCenter=true&width=500&lines=Mobile+%26+Web+Developer;Kotlin+%7C+Flutter+%7C+React+Native;Laravel+%7C+Python+%7C+Docker;Open+for+Collaboration!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F85D7F&center=true&vCenter=true&width=500&lines=Mobile+%26+Web+Developer;Kotlin+%7C+Java+%7C+Flutter+%7C+React+Native;Laravel+%7C+Python+%7C+Docker;Open+for+Collaboration!" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZyRito-dit)
-![Profile Views](https://komarev.com/ghpvc/?username=ZyRito-dit&style=for-the-badge&color=blueviolet)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@noahkirim)
+[![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white)](https://dribbble.com/rifat_centrino)
 
 </div>
 
@@ -19,9 +20,9 @@
 ### 💬 About Me
 
 - 📱 Fokus pada pengembangan aplikasi **Mobile** (Android/Cross-platform) dan **Web**.
-- ⚙️ Terbiasa membangun *backend* dengan Laravel & Python, serta *environment* berbasis Docker.
+- ⚙️ Terbiasa membangun *backend* dengan Laravel, Java & Python, serta *environment* berbasis Docker.
 - 🚀 Terbuka untuk kolaborasi dan pengerjaan project baru.
-- 🤝 Yuk terhubung di [LinkedIn](https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/)!
+- 🤝 Yuk terhubung di [LinkedIn](https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/), baca tulisan di [Medium](https://medium.com/@noahkirim), atau cek desain di [Dribbble](https://dribbble.com/rifat_centrino)!
 
 ---
 
@@ -36,6 +37,7 @@
 [![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev)
 
 **Web & Backend**  
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com)
 [![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net)
 [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
