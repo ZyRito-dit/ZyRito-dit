@@ -19,10 +19,17 @@
 
 ### 💬 About Me
 
+<p align="right">
+  <img width="210" src="./furina.png" alt="Furina" /><br/>
+  <sub>Art by <b>pport</b></sub>
+</p>
+
 - 📱 Fokus pada pengembangan aplikasi **Mobile** (Android/Cross-platform) dan **Web**.
-- ⚙️ Terbiasa membangun *backend* dengan Laravel, Java & Python, serta *environment* berbasis Docker, XAMPP & Laragon.
+- ⚙️ Terbiasa membangun *backend* dengan **Laravel, Java & Python**, serta *environment* berbasis **Docker, XAMPP & Laragon**.
 - 🚀 Terbuka untuk kolaborasi dan pengerjaan project baru.
 - 🤝 Yuk terhubung di [LinkedIn](https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/), baca tulisan di [Medium](https://medium.com/@noahkirim), atau cek desain di [Dribbble](https://dribbble.com/rifat_centrino)!
+
+<br clear="right"/>
 
 ---
 
@@ -63,14 +70,22 @@
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZyRito-dit&theme=radical" alt="GitHub Stats" />
+  <a href="https://github.com/ZyRito-dit">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZyRito-dit&theme=radical" alt="GitHub Stats" />
+  </a>
   <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZyRito-dit&theme=radical" alt="Top Langs" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZyRito-dit&theme=radical" alt="Stats" />
+  <a href="https://github.com/ZyRito-dit">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZyRito-dit&theme=radical" alt="Top Langs" />
+  </a>
+  <a href="https://github.com/ZyRito-dit">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZyRito-dit&theme=radical" alt="Stats" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZyRito-dit&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <a href="https://github.com/ZyRito-dit">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZyRito-dit&theme=radical&hide_border=true" alt="GitHub Streak" />
+  </a>
 </p>
 
 ---
