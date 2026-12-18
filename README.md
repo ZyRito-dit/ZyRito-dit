@@ -20,7 +20,7 @@
 ### 💬 About Me
 
 - 📱 Fokus pada pengembangan aplikasi **Mobile** (Android/Cross-platform) dan **Web**.
-- ⚙️ Terbiasa membangun *backend* dengan Laravel, Java & Python, serta *environment* berbasis Docker.
+- ⚙️ Terbiasa membangun *backend* dengan Laravel, Java & Python, serta *environment* berbasis Docker, XAMPP & Laragon.
 - 🚀 Terbuka untuk kolaborasi dan pengerjaan project baru.
 - 🤝 Yuk terhubung di [LinkedIn](https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/), baca tulisan di [Medium](https://medium.com/@noahkirim), atau cek desain di [Dribbble](https://dribbble.com/rifat_centrino)!
 
@@ -44,10 +44,14 @@
 
 **Database**  
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org)
 [![DBeaver](https://img.shields.io/badge/DBeaver-372923?style=for-the-badge&logo=dbeaver&logoColor=white)](https://dbeaver.io)
 
-**DevOps, Tools & Version Control**  
+**DevOps, Environment & Tools**  
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com)
+[![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white)](https://laragon.org)
+[![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)](https://www.apachefriends.org)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
 [![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com)
