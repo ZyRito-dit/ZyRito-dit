@@ -1,6 +1,33 @@
+<div align="center">
+
 # Hi there, I'm ZyRito-dit 👋
 
-### 🛠️ Tech Stack & Languages
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F85D7F&center=true&vCenter=true&width=500&lines=Mobile+%26+Web+Developer;Kotlin+%7C+Flutter+%7C+React+Native;Laravel+%7C+Python+%7C+Docker;Open+for+Collaboration!" alt="Typing SVG" />
+</a>
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZyRito-dit)
+![Profile Views](https://komarev.com/ghpvc/?username=ZyRito-dit&style=for-the-badge&color=blueviolet)
+
+</div>
+
+---
+
+### 💬 About Me
+
+- 📱 Fokus pada pengembangan aplikasi **Mobile** (Android/Cross-platform) dan **Web**.
+- ⚙️ Terbiasa membangun *backend* dengan Laravel & Python, serta *environment* berbasis Docker.
+- 🚀 Terbuka untuk kolaborasi dan pengerjaan project baru.
+- 🤝 Yuk terhubung di [LinkedIn](https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/)!
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<div align="center">
 
 **Mobile Development**  
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com)
@@ -13,25 +40,35 @@
 [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
 
-**Database & Tools**  
+**Database**  
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com)
 [![DBeaver](https://img.shields.io/badge/DBeaver-372923?style=for-the-badge&logo=dbeaver&logoColor=white)](https://dbeaver.io)
 
-**Tools & Version Control**  
+**DevOps, Tools & Version Control**  
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
 [![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com)
 
+</div>
+
 ---
 
 ### 📊 GitHub Activity
+
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZyRito-dit&theme=radical" alt="GitHub Stats" />
+  <br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZyRito-dit&theme=radical" alt="Top Langs" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZyRito-dit&theme=radical" alt="Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZyRito-dit&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-### 💬 About Me
-- 📱 Fokus pada pengembangan aplikasi Mobile dan Web.
-- 🚀 Terbuka untuk kolaborasi dan pengerjaan project baru.
+<div align="center">
+  <sub>Built with ❤️ by <b>Muhammad Rif'at Al Fatona</b> (ZyRito-dit)</sub>
+</div>
