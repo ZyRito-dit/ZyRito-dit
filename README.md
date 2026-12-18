@@ -19,17 +19,22 @@
 
 ### 💬 About Me
 
-<p align="right">
-  <img width="210" src="./furina.png" alt="Furina" /><br/>
-  <sub>Art by <b>pport</b></sub>
-</p>
-
-- 📱 Fokus pada pengembangan aplikasi **Mobile** (Android/Cross-platform) dan **Web**.
-- ⚙️ Terbiasa membangun *backend* dengan **Laravel, Java & Python**, serta *environment* berbasis **Docker, XAMPP & Laragon**.
-- 🚀 Terbuka untuk kolaborasi dan pengerjaan project baru.
-- 🤝 Yuk terhubung di [LinkedIn](https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/), baca tulisan di [Medium](https://medium.com/@noahkirim), atau cek desain di [Dribbble](https://dribbble.com/rifat_centrino)!
-
-<br clear="right"/>
+<table>
+  <tr>
+    <td valign="middle" width="70%">
+      <ul>
+        <li>📱 Fokus pada pengembangan aplikasi <b>Mobile</b> (Android/Cross-platform) dan <b>Web</b>.</li>
+        <li>⚙️ Terbiasa membangun <i>backend</i> dengan <b>Laravel, Java & Python</b>, serta <i>environment</i> berbasis <b>Docker, XAMPP & Laragon</b>.</li>
+        <li>🚀 Terbuka untuk kolaborasi dan pengerjaan project baru.</li>
+        <li>🤝 Yuk terhubung di <a href="https://www.linkedin.com/in/rif-at-al-fatona-8025b8395/">LinkedIn</a>, baca tulisan di <a href="https://medium.com/@noahkirim">Medium</a>, atau cek desain di <a href="https://dribbble.com/rifat_centrino">Dribbble</a>!</li>
+      </ul>
+    </td>
+    <td align="center" valign="middle" width="30%">
+      <img width="200" src="./furina.png" alt="Furina" /><br/>
+      <sub>Art by <b>pport</b></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
